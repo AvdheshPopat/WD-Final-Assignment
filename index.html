@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduQuest Consultants LLP | Career, Finance &amp; Overseas Education Counselling</title>
+<meta name="description" content="Career counselling, finance counselling and overseas education guidance, plus free Class 9 and 10 maths lessons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<div id="logoWrap" class="logo-wrap"><img src="logo.png" alt="EduQuest Consultants LLP logo"></div>
+<button id="menuBtn" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<div id="menu" class="menu" aria-hidden="true">
+  <nav>
+    <a href="#top">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#youtube">Free Maths</a>
+    <a href="#testimonials" id="navTestimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="https://wa.me/919370280633" target="_blank" rel="noopener">WhatsApp us</a>
+  </nav>
+</div>
+
+<main>
+
+<section class="hero dark" id="top">
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <h1>Find the right career. Fund it smartly. Study anywhere.</h1>
+  <p>Career, finance and overseas education counselling for students and young professionals.</p>
+  <a class="btn cta" href="https://wa.me/919370280633?text=Hi%20EduQuest%2C%20I%20would%20like%20a%20free%20consultation." target="_blank" rel="noopener">Book a Free Consultation</a>
+</section>
+
+<section id="services" class="light">
+  <h2>Our Services</h2>
+  <div class="cards">
+
+    <article class="card">
+      <h3>Career Counselling</h3>
+      <p>Advice on the best career for you, based on your aptitude and current market needs.</p>
+      <button class="more" aria-expanded="false">Know more</button>
+      <div class="panel" hidden>
+        <ul>
+          <li><strong>Analysis:</strong> aptitude, interest and personality profiles to find the most suitable areas.</li>
+          <li><strong>Advice:</strong> choosing courses and streams, building a career strategy, and key skills such as data analysis, finance, digital marketing and consultancy.</li>
+        </ul>
+        <p class="result"><strong>Result:</strong> a practical, achievable 3–5 year career strategy with key stages.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>Finance Counselling</h3>
+      <p>Guidance on the financial side of your education and career goals.</p>
+      <button class="more" aria-expanded="false">Know more</button>
+      <div class="panel" hidden>
+        <ul>
+          <li><strong>Financial forecasting:</strong> likely costs including tuition, living, travel and insurance.</li>
+          <li><strong>Sources of finance:</strong> education loans, grants and family funds, with advice on repayment and interest rates.</li>
+          <li><strong>Money management:</strong> savings, contingency planning, and basics of investing (including SIPs), insurance and taxation.</li>
+        </ul>
+        <p class="result"><strong>Result:</strong> a cost-effective, long-term financial strategy that reduces indebtedness.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>Overseas Education</h3>
+      <p>End-to-end support for studying abroad: USA, Canada, UK and Australia.</p>
+      <button class="more" aria-expanded="false">Know more</button>
+      <div class="panel" hidden>
+        <ul>
+          <li><strong>Choice:</strong> the right country, institution and course for your profile, finances and goals.</li>
+          <li><strong>Application:</strong> shortlisting, help with SOPs and LORs, and deadline tracking.</li>
+          <li><strong>Exams:</strong> IELTS, TOEFL, GRE, GMAT and SAT guidance.</li>
+          <li><strong>Visa and pre-departure:</strong> documents, proof of funds, housing, currency and orientation.</li>
+        </ul>
+        <p class="result"><strong>Result:</strong> a well-placed application and a smooth move abroad.</p>
+      </div>
+    </article>
+
+    <article class="card free">
+      <span class="badge">FREE</span>
+      <h3>Maths on YouTube</h3>
+      <p>Free maths lessons for Class 9 and 10, taught by Jitendra Aaya.</p>
+      <a class="more link" href="#youtube">Watch lessons</a>
+    </article>
+
+  </div>
+</section>
+
+<section id="about" class="dark">
+  <h2>About EduQuest</h2>
+  <p>EduQuest was started by Jitendra Aaya, who had deep knowledge in education and careers and saw an opportunity in consultancy to help more people benefit from it. Today it is carried forward by Teerth Aaya.</p>
+</section>
+
+<section id="youtube" class="light">
+  <h2>Free Maths Lessons: Class 9 &amp; 10</h2>
+  <p>Taught by Jitendra Aaya on the EduQuest Consultants YouTube channel.</p>
+  <div class="video-grid" id="videoGrid"></div>
+  <a class="btn" href="https://youtube.com/@eqcllp" target="_blank" rel="noopener">Subscribe on YouTube</a>
+</section>
+
+<section id="testimonials" class="dark">
+  <h2>What Students Say</h2>
+  <div class="cards" id="testimonialGrid"></div>
+</section>
+
+<section id="contact" class="light">
+  <h2>Get in Touch</h2>
+  <div class="contact-wrap">
+    <form id="inquiryForm">
+      <label>Your name <input type="text" id="name" required></label>
+      <label>Phone number <input type="tel" id="phone" required></label>
+      <label>Interested in
+        <select id="service">
+          <option>Career Counselling</option>
+          <option>Finance Counselling</option>
+          <option>Overseas Education</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message <textarea id="msg" rows="4"></textarea></label>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+    </form>
+    <div class="contact-info">
+      <p>Prefer to talk? Message or call us directly.</p>
+      <p><a class="btn" href="https://wa.me/919370280633" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      <p><a class="btn outline" href="tel:+919370280633">Call +91 93702 80633</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="dark">
+  <p>© <span id="year"></span> EduQuest Consultants LLP</p>
+  <p><a href="https://youtube.com/@eqcllp" target="_blank" rel="noopener">YouTube</a> · <a href="https://wa.me/919370280633" target="_blank" rel="noopener">WhatsApp</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
